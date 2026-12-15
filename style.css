@@ -1,0 +1,108 @@
+/* style.css - Tarjeta navideña para Josue Nuñez | Autor: Nicolás Pazmiño */
+
+:root {
+  --fondo: #0b1d14;
+  --terminal: #0f2a1d;
+  --barra: #17392a;
+  --verde: #39ff88;
+  --rojo: #ff4d4d;
+  --dorado: #ffd166;
+  --texto: #d6f5e3;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.08) 0 2px, transparent 3px),
+    radial-gradient(circle at 70% 60%, rgba(255, 255, 255, 0.08) 0 2px, transparent 3px),
+    radial-gradient(circle at 40% 85%, rgba(255, 255, 255, 0.08) 0 2px, transparent 3px),
+    var(--fondo);
+  background-size: 120px 120px, 160px 160px, 200px 200px, auto;
+  font-family: "Courier New", Consolas, monospace;
+  color: var(--texto);
+}
+
+.terminal {
+  width: 100%;
+  max-width: 720px;
+  background: var(--terminal);
+  border: 1px solid var(--verde);
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(57, 255, 136, 0.25);
+  overflow: hidden;
+}
+
+.barra {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--barra);
+}
+
+.punto {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.rojo { background: var(--rojo); }
+.amarillo { background: var(--dorado); }
+.verde { background: var(--verde); }
+
+.titulo {
+  margin-left: 10px;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.pantalla {
+  padding: 24px 22px 28px;
+  line-height: 1.6;
+}
+
+.linea {
+  color: var(--verde);
+  margin-top: 14px;
+}
+
+.prompt {
+  color: var(--dorado);
+  margin-right: 8px;
+}
+
+.salida {
+  margin: 6px 0 0 18px;
+}
+
+h1 {
+  margin: 22px 0 10px;
+  font-size: 1.9rem;
+  color: var(--rojo);
+  text-shadow: 0 0 10px rgba(255, 77, 77, 0.5);
+}
+
+h1::before {
+  content: "🎄 ";
+}
+
+.firma {
+  margin-top: 28px;
+  text-align: right;
+  color: var(--dorado);
+}
+
+@media (max-width: 480px) {
+  h1 { font-size: 1.4rem; }
+  .pantalla { padding: 18px 14px; }
+}
